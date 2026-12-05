@@ -1,13 +1,13 @@
 {
-  "generation": 167,
-  "updated_at": "2026-12-04T10:15:09.414497+00:00",
-  "mean_v": 0.20843893,
-  "standard_deviation_v": 0.13501476,
-  "active_cells": 2767,
+  "generation": 168,
+  "updated_at": "2026-12-05T07:42:29.765680+00:00",
+  "mean_v": 0.20847118,
+  "standard_deviation_v": 0.13499293,
+  "active_cells": 2765,
   "total_cells": 4096,
-  "steps": 160,
-  "daily_generations": 3,
-  "cadence_date": "2026-12-04",
+  "steps": 96,
+  "daily_generations": 5,
+  "cadence_date": "2026-12-05",
   "event": "schedule",
-  "scheduled_slot": "2026-12-04T08:17Z"
+  "scheduled_slot": "2026-12-05T04:17Z"
 }
