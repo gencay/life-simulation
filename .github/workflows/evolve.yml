@@ -26,9 +26,6 @@ jobs:
   evolve-and-deploy:
     runs-on: ubuntu-latest
     timeout-minutes: 10
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
 
     steps:
       - name: Check out repository
@@ -73,6 +70,16 @@ jobs:
         with:
           path: site
 
+  # A separate job ensures the uploaded artifact is listed before deployment looks it up.
+  deploy:
+    needs: evolve-and-deploy
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+
+    steps:
       - name: Deploy dashboard
         id: deployment
         uses: actions/deploy-pages@v5
