@@ -2689,5 +2689,18 @@
     "cadence_date": "2026-12-29",
     "event": "schedule",
     "scheduled_slot": "2026-12-29T12:17Z"
+  },
+  {
+    "generation": "208",
+    "updated_at": "2026-12-29T22:12:39.483646+00:00",
+    "mean_v": "0.20971571",
+    "standard_deviation_v": "0.1341601",
+    "active_cells": "2766",
+    "total_cells": "4096",
+    "steps": "80",
+    "daily_generations": "6",
+    "cadence_date": "2026-12-29",
+    "event": "schedule",
+    "scheduled_slot": "2026-12-29T20:17Z"
   }
 ]
